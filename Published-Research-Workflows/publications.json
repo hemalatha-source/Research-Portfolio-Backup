@@ -1,0 +1,32 @@
+[
+  {
+    "year": 2023,
+    "journal": "Bioengineering",
+    "title": "Comparison, Analysis, and Molecular Dynamics Simulations of Structures of a Viral Protein Modeled Using Various Computational Tools",
+    "pmid": "37760106",
+    "doi": "10.3390/bioengineering10091004",
+    "role": "First author",
+    "type": "Research article",
+    "status": "Original code/data not supplied for this portfolio"
+  },
+  {
+    "year": 2022,
+    "journal": "Biomolecules",
+    "title": "Effects of Calcium Ions on the Antimicrobial Activity of Gramicidin A",
+    "pmid": "36551225",
+    "doi": "10.3390/biom12121799",
+    "role": "Co-author",
+    "type": "Research article",
+    "status": "Original code/data not supplied for this portfolio"
+  },
+  {
+    "year": 2022,
+    "journal": "Tzu Chi Medical Journal",
+    "title": "Hepatitis C virus core protein: Not just a nucleocapsid building block, but an immunity and inflammation modulator",
+    "pmid": "35465281",
+    "doi": "10.4103/tcmj.tcmj_97_21",
+    "role": "First-listed author",
+    "type": "Review",
+    "status": "Literature review; no computational reproduction claimed"
+  }
+]
